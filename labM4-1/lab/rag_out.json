@@ -1,0 +1,424 @@
+{
+ "close": {
+  "mode": "close",
+  "chunk": "clause",
+  "model": "deepseek-flash",
+  "queries": 14,
+  "ok": 2,
+  "wrong": 5,
+  "abstain": 7,
+  "cited": 0,
+  "prompt_tokens_avg": 55.2,
+  "prompt_tokens_total": 773,
+  "seconds": 7.9,
+  "rows": [
+   {
+    "qid": "Q01",
+    "question": "Ⅳ类水的化学需氧量（COD）限值是多少？",
+    "answer": "Ⅳ类水COD限值为30 mg/L。",
+    "verdict": "ok",
+    "cited": false,
+    "prompt_tokens": 57,
+    "completion_tokens": 11,
+    "hits": [],
+    "hit_gold": false,
+    "latency_s": 0.61
+   },
+   {
+    "qid": "Q02",
+    "question": "Ⅲ类水的氨氮限值是多少 mg/L？",
+    "answer": "1.0 mg/L。",
+    "verdict": "wrong",
+    "cited": false,
+    "prompt_tokens": 53,
+    "completion_tokens": 6,
+    "hits": [],
+    "hit_gold": false,
+    "latency_s": 0.75
+   },
+   {
+    "qid": "Q03",
+    "question": "Ⅴ类水的总磷标准是多少？",
+    "answer": "Ⅴ类水总磷标准：湖库0.2 mg/L，河流0.4 mg/L。",
+    "verdict": "ok",
+    "cited": false,
+    "prompt_tokens": 51,
+    "completion_tokens": 23,
+    "hits": [],
+    "hit_gold": false,
+    "latency_s": 0.51
+   },
+   {
+    "qid": "Q04",
+    "question": "第一类建设用地土壤中铅的筛选值是多少 mg/kg？",
+    "answer": "GB 36600-2018 第一类建设用地土壤铅筛选值为 170 mg/kg。",
+    "verdict": "wrong",
+    "cited": false,
+    "prompt_tokens": 55,
+    "completion_tokens": 20,
+    "hits": [],
+    "hit_gold": false,
+    "latency_s": 0.46
+   },
+   {
+    "qid": "Q05",
+    "question": "核心管控区已有排口最迟什么时候完成拆除或迁出？",
+    "answer": "不知道。",
+    "verdict": "abstain",
+    "cited": false,
+    "prompt_tokens": 57,
+    "completion_tokens": 2,
+    "hits": [],
+    "hit_gold": false,
+    "latency_s": 0.45
+   },
+   {
+    "qid": "Q06",
+    "question": "混排口必须什么时候完成雨污分流改造？",
+    "answer": "不知道。混排口雨污分流改造完成时限因地区和政策而异，无统一规定。",
+    "verdict": "abstain",
+    "cited": false,
+    "prompt_tokens": 53,
+    "completion_tokens": 20,
+    "hits": [],
+    "hit_gold": false,
+    "latency_s": 0.56
+   },
+   {
+    "qid": "Q07",
+    "question": "NDVI 均值低于多少的汇水区列为重点修复区？",
+    "answer": "不知道。NDVI 阈值无统一国标，需依当地基线或项目方案确定。",
+    "verdict": "abstain",
+    "cited": false,
+    "prompt_tokens": 57,
+    "completion_tokens": 20,
+    "hits": [],
+    "hit_gold": false,
+    "latency_s": 0.53
+   },
+   {
+    "qid": "Q08",
+    "question": "单期影像的无效像元比例超过多少该期成果作废？",
+    "answer": "不知道。",
+    "verdict": "abstain",
+    "cited": false,
+    "prompt_tokens": 58,
+    "completion_tokens": 2,
+    "hits": [],
+    "hit_gold": false,
+    "latency_s": 0.36
+   },
+   {
+    "qid": "Q09",
+    "question": "同一汇水区近 30 天同类投诉达到几件算投诉热点？",
+    "answer": "不知道",
+    "verdict": "abstain",
+    "cited": false,
+    "prompt_tokens": 60,
+    "completion_tokens": 1,
+    "hits": [],
+    "hit_gold": false,
+    "latency_s": 0.53
+   },
+   {
+    "qid": "Q10",
+    "question": "排口图层 outfalls 的 type 字段有哪些取值？",
+    "answer": "不知道",
+    "verdict": "abstain",
+    "cited": false,
+    "prompt_tokens": 55,
+    "completion_tokens": 1,
+    "hits": [],
+    "hit_gold": false,
+    "latency_s": 0.41
+   },
+   {
+    "qid": "Q11",
+    "question": "生态保护红线内因监测确需新建的建筑高度不得超过多少？",
+    "answer": "不知道。生态保护红线内监测设施建设无统一建筑高度限值，须按现行准入规定和地方要求执行。",
+    "verdict": "abstain",
+    "cited": false,
+    "prompt_tokens": 56,
+    "completion_tokens": 25,
+    "hits": [],
+    "hit_gold": false,
+    "latency_s": 0.58
+   },
+   {
+    "qid": "Q12",
+    "question": "汛期橙色预警有哪些响应措施？",
+    "answer": "启动24小时值守，加密监测预警；排查隐患、管控风险点；备足抢险物资队伍；必要时转移受威胁群众并停运停业。",
+    "verdict": "wrong",
+    "cited": false,
+    "prompt_tokens": 50,
+    "completion_tokens": 33,
+    "hits": [],
+    "hit_gold": false,
+    "latency_s": 0.85
+   },
+   {
+    "qid": "Q13",
+    "question": "生态修复项目验收要求 NDVI 均值提升不低于多少？",
+    "answer": "国家层面无统一 NDVI 提升阈值，验收标准由项目方案或地方规定确定。",
+    "verdict": "wrong",
+    "cited": false,
+    "prompt_tokens": 55,
+    "completion_tokens": 20,
+    "hits": [],
+    "hit_gold": false,
+    "latency_s": 0.59
+   },
+   {
+    "qid": "Q14",
+    "question": "日排放量达到多少的排口必须安装在线监测设备？",
+    "answer": "CODcr、氨氮、总磷、总氮重点排污单位日排放量达100吨（工业废水）须装在线监测；具体依行业与地方规定。",
+    "verdict": "wrong",
+    "cited": false,
+    "prompt_tokens": 56,
+    "completion_tokens": 36,
+    "hits": [],
+    "hit_gold": false,
+    "latency_s": 0.7
+   }
+  ]
+ },
+ "open": {
+  "mode": "open",
+  "chunk": "clause",
+  "model": "deepseek-flash",
+  "queries": 14,
+  "ok": 14,
+  "wrong": 0,
+  "abstain": 0,
+  "cited": 14,
+  "prompt_tokens_avg": 321.1,
+  "prompt_tokens_total": 4495,
+  "seconds": 10.7,
+  "rows": [
+   {
+    "qid": "Q01",
+    "question": "Ⅳ类水的化学需氧量（COD）限值是多少？",
+    "answer": "Ⅳ类水的化学需氧量（COD）限值为30 mg/L。[来源1]",
+    "verdict": "ok",
+    "cited": true,
+    "prompt_tokens": 352,
+    "completion_tokens": 20,
+    "hits": [
+     "D02#c2",
+     "D05#c4",
+     "D10#c2"
+    ],
+    "hit_gold": true,
+    "latency_s": 1.01
+   },
+   {
+    "qid": "Q02",
+    "question": "Ⅲ类水的氨氮限值是多少 mg/L？",
+    "answer": "Ⅲ类水的氨氮限值为1.0 mg/L [来源1]。",
+    "verdict": "ok",
+    "cited": true,
+    "prompt_tokens": 435,
+    "completion_tokens": 16,
+    "hits": [
+     "D02#c2",
+     "D02#c3",
+     "D02#c4"
+    ],
+    "hit_gold": true,
+    "latency_s": 0.5
+   },
+   {
+    "qid": "Q03",
+    "question": "Ⅴ类水的总磷标准是多少？",
+    "answer": "Ⅴ类水总磷限值为0.4 mg/L，湖库为0.2 mg/L。[来源1]",
+    "verdict": "ok",
+    "cited": true,
+    "prompt_tokens": 401,
+    "completion_tokens": 26,
+    "hits": [
+     "D02#c3",
+     "D10#c2",
+     "D02#c2"
+    ],
+    "hit_gold": true,
+    "latency_s": 0.89
+   },
+   {
+    "qid": "Q04",
+    "question": "第一类建设用地土壤中铅的筛选值是多少 mg/kg？",
+    "answer": "第一类建设用地土壤中铅的筛选值是400 mg/kg。[来源1]",
+    "verdict": "ok",
+    "cited": true,
+    "prompt_tokens": 376,
+    "completion_tokens": 16,
+    "hits": [
+     "D03#c2",
+     "D03#c1",
+     "D03#c3"
+    ],
+    "hit_gold": true,
+    "latency_s": 0.78
+   },
+   {
+    "qid": "Q05",
+    "question": "核心管控区已有排口最迟什么时候完成拆除或迁出？",
+    "answer": "核心管控区已有排口最迟应在2026年12月底前完成拆除或迁出。[来源1]",
+    "verdict": "ok",
+    "cited": true,
+    "prompt_tokens": 335,
+    "completion_tokens": 24,
+    "hits": [
+     "D01#c3",
+     "D01#c2",
+     "D01#c6"
+    ],
+    "hit_gold": true,
+    "latency_s": 0.82
+   },
+   {
+    "qid": "Q06",
+    "question": "混排口必须什么时候完成雨污分流改造？",
+    "answer": "混排口必须在2026年12月31日前完成雨污分流改造。[来源1]",
+    "verdict": "ok",
+    "cited": true,
+    "prompt_tokens": 294,
+    "completion_tokens": 20,
+    "hits": [
+     "D05#c3",
+     "D05#c1",
+     "D12#c1"
+    ],
+    "hit_gold": true,
+    "latency_s": 0.63
+   },
+   {
+    "qid": "Q07",
+    "question": "NDVI 均值低于多少的汇水区列为重点修复区？",
+    "answer": "NDVI 均值低于 0.15 的汇水区列为重点修复区。[来源1]",
+    "verdict": "ok",
+    "cited": true,
+    "prompt_tokens": 297,
+    "completion_tokens": 22,
+    "hits": [
+     "D06#c1",
+     "D06#c2",
+     "D06#c3"
+    ],
+    "hit_gold": true,
+    "latency_s": 0.65
+   },
+   {
+    "qid": "Q08",
+    "question": "单期影像的无效像元比例超过多少该期成果作废？",
+    "answer": "单期影像中NoData像元比例超过5%的，该期成果作废。[来源1]",
+    "verdict": "ok",
+    "cited": true,
+    "prompt_tokens": 291,
+    "completion_tokens": 23,
+    "hits": [
+     "D07#c3",
+     "D07#c2",
+     "D04#c3"
+    ],
+    "hit_gold": true,
+    "latency_s": 0.51
+   },
+   {
+    "qid": "Q09",
+    "question": "同一汇水区近 30 天同类投诉达到几件算投诉热点？",
+    "answer": "同一汇水区近30天内同类投诉达到5件及以上算投诉热点 [来源1]。",
+    "verdict": "ok",
+    "cited": true,
+    "prompt_tokens": 279,
+    "completion_tokens": 20,
+    "hits": [
+     "D09#c1",
+     "D11#c4",
+     "D09#c2"
+    ],
+    "hit_gold": true,
+    "latency_s": 0.57
+   },
+   {
+    "qid": "Q10",
+    "question": "排口图层 outfalls 的 type 字段有哪些取值？",
+    "answer": "outfalls 图层 type 字段取值为 rain、mixed、temp 三种 [来源1]。",
+    "verdict": "ok",
+    "cited": true,
+    "prompt_tokens": 325,
+    "completion_tokens": 20,
+    "hits": [
+     "D12#c1",
+     "D11#c2",
+     "D12#c2"
+    ],
+    "hit_gold": true,
+    "latency_s": 0.64
+   },
+   {
+    "qid": "Q11",
+    "question": "生态保护红线内因监测确需新建的建筑高度不得超过多少？",
+    "answer": "生态保护红线内因生态监测确需新建的建筑，单体建筑高度不得超过6米。[来源1]",
+    "verdict": "ok",
+    "cited": true,
+    "prompt_tokens": 266,
+    "completion_tokens": 22,
+    "hits": [
+     "D04#c3",
+     "D04#c5",
+     "D04#c1"
+    ],
+    "hit_gold": true,
+    "latency_s": 1.09
+   },
+   {
+    "qid": "Q12",
+    "question": "汛期橙色预警有哪些响应措施？",
+    "answer": "橙色预警响应措施：关闭全部临时排口，停止涉水施工，水质监测加密至每日一次，混排口开启应急调蓄设施。[来源1]",
+    "verdict": "ok",
+    "cited": true,
+    "prompt_tokens": 269,
+    "completion_tokens": 35,
+    "hits": [
+     "D14#c3",
+     "D14#c2",
+     "D01#c6"
+    ],
+    "hit_gold": true,
+    "latency_s": 0.87
+   },
+   {
+    "qid": "Q13",
+    "question": "生态修复项目验收要求 NDVI 均值提升不低于多少？",
+    "answer": "生态修复项目验收要求修复完成后连续两个季度NDVI均值较修复前提升不低于0.05，且不出现新的低值斑块 [来源2]。",
+    "verdict": "ok",
+    "cited": true,
+    "prompt_tokens": 291,
+    "completion_tokens": 34,
+    "hits": [
+     "D06#c3",
+     "D06#c1",
+     "D06#c4"
+    ],
+    "hit_gold": true,
+    "latency_s": 0.83
+   },
+   {
+    "qid": "Q14",
+    "question": "日排放量达到多少的排口必须安装在线监测设备？",
+    "answer": "日排放量不小于500立方米的排口必须安装在线监测设备。[来源1]",
+    "verdict": "ok",
+    "cited": true,
+    "prompt_tokens": 284,
+    "completion_tokens": 18,
+    "hits": [
+     "D05#c4",
+     "D05#c3",
+     "D05#c1"
+    ],
+    "hit_gold": true,
+    "latency_s": 0.82
+   }
+  ]
+ }
+}
