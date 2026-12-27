@@ -1,0 +1,11 @@
+collection：ecolab_clauses（cosine，HNSW M=16）
+条数：57 ｜ 维度：512 ｜ 磁盘：C:\Users\Lenovo\Desktop\2026-jgt-2510705108\labM4-2\lab\chroma_db
+示例返回：D10#c2  相似度 0.748
+元数据：{"chars": 88, "doc": "D10", "effective": "2025-02-01", "kind": "政策法规", "region": "福建省", "title": "小流域水质提升考核办法"}
+[stderr]
+
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 71/71 [00:00<00:00, 3986.87it/s]
+
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 71/71 [00:00<00:00, 2629.59it/s]
